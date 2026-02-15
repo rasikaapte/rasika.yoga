@@ -1,0 +1,143 @@
+.offerings {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, #faf9f7 0%, #ffffff 100%);
+}
+
+.offerings-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.offerings-title {
+  font-family: 'Georgia', serif;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 400;
+  color: #2d4a3e;
+  text-align: center;
+  margin: 0 0 1rem 0;
+}
+
+.offerings-subtitle {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.1rem;
+  color: #6b7280;
+  text-align: center;
+  margin: 0 0 4rem 0;
+  font-weight: 300;
+}
+
+.offerings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.offering-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.offering-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.offering-image-container {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.offering-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transition: transform 0.5s ease;
+}
+
+.offering-card:hover .offering-image {
+  transform: scale(1.08);
+}
+
+.offering-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+}
+
+.offering-content {
+  padding: 1.75rem;
+}
+
+.offering-name {
+  font-family: 'Georgia', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #2d4a3e;
+  margin: 0 0 0.75rem 0;
+}
+
+.offering-description {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 0 1.25rem 0;
+}
+
+.offering-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #c77d5e;
+  transition: gap 0.3s ease;
+}
+
+.offering-card:hover .offering-link {
+  gap: 0.75rem;
+}
+
+.offering-link svg {
+  transition: transform 0.3s ease;
+}
+
+.offering-card:hover .offering-link svg {
+  transform: translateX(2px);
+}
+
+@media (max-width: 1024px) {
+  .offerings-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .offerings {
+    padding: 4rem 1.5rem;
+  }
+
+  .offerings-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .offering-image-container {
+    height: 200px;
+  }
+
+  .offerings-subtitle {
+    margin-bottom: 3rem;
+  }
+}

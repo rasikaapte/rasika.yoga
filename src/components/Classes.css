@@ -1,0 +1,146 @@
+.classes {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, #f8f6f3 0%, #faf9f7 100%);
+}
+
+.classes-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.classes-label {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #c77d5e;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  display: block;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.classes-title {
+  font-family: 'Georgia', serif;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 400;
+  color: #2d4a3e;
+  text-align: center;
+  margin: 0 0 1rem 0;
+}
+
+.classes-subtitle {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.1rem;
+  color: #6b7280;
+  text-align: center;
+  margin: 0 0 4rem 0;
+  font-weight: 300;
+}
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.class-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.class-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  border-color: rgba(199, 125, 94, 0.2);
+}
+
+.class-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.class-name {
+  font-family: 'Georgia', serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: #2d4a3e;
+  margin: 0;
+}
+
+.class-level {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #c77d5e;
+  background: rgba(199, 125, 94, 0.1);
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.class-description {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+}
+
+.class-details {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.class-detail {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.class-detail svg {
+  color: #c77d5e;
+}
+
+.class-cta {
+  width: 100%;
+  padding: 0.85rem 1.5rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #c77d5e;
+  background: transparent;
+  border: 2px solid #c77d5e;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.class-cta:hover {
+  background: #c77d5e;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .classes {
+    padding: 4rem 1.5rem;
+  }
+
+  .classes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .classes-subtitle {
+    margin-bottom: 3rem;
+  }
+}
